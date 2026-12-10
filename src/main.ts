@@ -107,8 +107,10 @@ function UpdageDestinationBar():void{
     destinationsBar.innerHTML = "";
     if(isMobile()){
         menu.style.scale = "1"
+        destinationsBar.style.display = "none";
     }else{
         menu.style.scale = "0"
+        destinationsBar.style.display = "flex";
     }
     pages.forEach((p:Page, index:number)=>{
         if(actualPage.name != p.name && p.name != "Erreur"){
